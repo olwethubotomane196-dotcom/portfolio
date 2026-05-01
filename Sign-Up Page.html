@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sing-Up</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="java.js" defer></script>
+</head>
+<body>
+<body>
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="Richfield-Logo.jpg" width="170" height="120">
+                <span>Richfield Connect</span>
+            </div>
+
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about page.html">About</a></li>
+                <li><a href="feed page.html">Feed</a></li>
+                <li><a href="sign-up page.html">Sign Up</a></li>
+                <li><a href="profile page.html">Profile</a></li>
+            </ul>
+    <button type="button" onclick="toggleDarkMode()" class="dark-btn">🌙</button>
+    </nav>
+</header>
+     
+<section class="form-section">
+
+    <h1>Create Account</h1>
+<form id="signupForm">
+    <input type="text"placeholder="Full Name" required>
+    <input type="text"id="studentNumber"placeholder="Student Number(123456)" required>
+    <input type="email"id="email"placeholder="Email Address" required>
+    <input type="password"id="password"placeholder="Password" required>
+    <input type="password"id="confirmPassword"placeholder="Confirm Password" required>
+
+    <select required>
+    <option value="">Select Campus</option>
+    <option>Durban</option>
+    <option>Online</option>
+    <option>Pretoria</option>
+    </select>
+
+    <textarea placeholder="Short Bio"></textarea>
+
+    <label>
+        <input type="checkbox" required>
+        Accept Terms & Conditions
+    </label>
+
+<button type="submit" class="btn">Join Now</button>
+</form>
+
+    
+</section>
+
+ <footer>
+        <p>© 2026 Student Connect</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="Richfield-Logo.jpg" width="170" height="120">
+                <span>Richfield Connect</span>
+            </div>
+
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about page.html">About</a></li>
+                <li><a href="feed page.html">Feed</a></li>
+                <li><a href="sign-up page.html">Sign Up</a></li>
+                <li><a href="profile page.html">Profile</a></li>
+            </ul>
+
+        </nav>
+    </header>
+     
+<section class="feed">
+    <div class="container">
+            <section class="feed page">
+ <div class="post">
+    <h4>Dylan | 2026-03-14</h4>
+    <p>Studying Networking Today!</p>
+
+    <div class="post-actions">
+        <button class="like-btn">❤️ Like (<span>0</span>)</button>
+        <button class="delete-btn">🗑 Delete</button>
+    </div>
+</div>
+
+<main>
+    <div class="post">
+    <h4>Khanya | 2026-04-03</h4>
+    <p>Anyone understands Math RIGHT NOW?</p>
+
+    <div class="post-actions">
+        <button class="like-btn">❤️ Like (<span>0</span>)</button>
+        <button class="delete-btn" onclick="deletePost(this)">🗑 Delete <span>0</span></button>
+    </div>
+</div>
+
+<div class="post">
+    <h4>Mai | 2026-03-21</h4>
+    <p>JavaScript is fun!</p>
+
+    <div class="post-actions">
+        <button class="like-btn" onclick="likePost(this)">❤️ Like <span>8</span></button>
+        <button class="delete-btn" onclick="deletePost(this)">🗑 Delete <span>0</span></button>
+    </div>
+</div>
+
+<div class="post">
+    <h4>Lisa | 2026-03-21</h4>
+    <p>Welcome to Richfield</p>
+
+    <div class="post-actions">
+        <button class="like-btn" onclick="likePost(this)">❤️ Like <span>5</span></button>
+        <button class="delete-btn" onclick="deletePost(this)">🗑 Delete <span>0</span></button>
+    </div>
+</div>
+
+    
+</section>
+</main>
+
+ <footer>
+        <p>© 2026 Student Connect</p>
+    </footer>
+
+<script src="java.js"></script>
+
+</body>
+</html>

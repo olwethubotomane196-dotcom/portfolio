@@ -1,0 +1,517 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #0047ab;
+
+    /* padding: 12px 25px; */
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+   width: 100%;
+
+    z-index: 100;
+    box-shadow: 0 4px 10px;
+
+}
+
+
+/* FORCE LOGO STYLE */
+.logo {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.logo img {
+    width: 75px !important;
+    height: 75px !important;
+    object-fit: contain !important;
+}
+
+.logo span {
+    color: white !important;
+    font-size: 26px !important;
+    font-weight: bold !important;
+    font-family: Arial, sans-serif !important;
+    line-height: 1 !important;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.apply-btn {
+    background: white;
+    color: #0047ab;
+    padding: 10px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+
+body{
+    margin:0;
+    font-family:Arial;
+    padding-top:90px;
+}
+
+/* HERO */
+.hero-section{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(to right,#0047ab,#00aaff);
+    color:white;
+}
+
+.hero-section h1{
+    font-size:50px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 28px;
+    background:white;
+    color:#0047ab;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:30px;
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:260px;
+    min-height:220px;
+    padding:25px;
+    background:#0047ab;
+    color:white;
+    border-radius:18px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 20px;
+    background:#f5f5f5;
+}
+
+.stat-box{
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:45px;
+    color:#0047ab;
+}
+
+/* WHY */
+.why{
+    text-align:center;
+    padding:70px 20px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:50px;
+}
+
+.review{
+    width:260px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer{
+    background:#0047ab;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* TITLE */
+.card h2 {
+    margin-top: 180px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* TEXT */
+.card p {
+    margin-top: 18px;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    background: #1247a6;
+}
+
+/* ===== FEED ===== */
+.feed .post {
+    border: 1px solid #ffffff;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* ===== FORM ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+input,
+textarea,
+select {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+/* ===== PROFILE ===== */
+.profile {
+    text-align: center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 8px 10px;
+        max-height: 160px;
+        overflow: hidden;
+    }
+
+    .logo {
+        margin-bottom: 5px;
+    }
+
+    .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .logo span {
+        font-size: 16px;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links li {
+        font-size: 12px;
+    }
+}
+
+/*Dark Mode*/
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .navbar {
+    background: #000;
+}
+
+.dark-mode .card,
+.dark-mode form,
+.dark-mode .post,
+.dark-mode section {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode a {
+    color: white;
+}
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* ABOUT PAGE */
+.about-page {
+    padding: 40px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #007cf0, #00bfff);
+    min-height: 100vh;
+}
+
+.about-title {
+    font-size: 42px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.about-intro {
+    color: white;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+/* CARD CONTAINER */
+.about-boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* CARD */
+.about-card {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    min-height: 420px;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+}
+
+.post-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.like-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.like-btn {
+    background: #ffe6ea;
+    color: #d10043;
+}
+
+.delete-btn {
+    background: #eeeeee;
+    color: #333;
+}
+
+.like-btn:hover {
+    transform: scale(1.05);
+}
+
+.delete-btn:hover {
+    background: #ddd;
+}
+
+/* PROFILE PAGE */
+.profile-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    min-height: 100vh;
+    background: linear-gradient(to right, #0047ab, #00bfff);
+}
+
+/* CARD */
+.profile-card {
+    background: white;
+    padding: 35px;
+    width: 350px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #0047ab;
+    margin-bottom: 20px;
+}
+
+/* NAME */
+.profile-card h2 {
+    color: #0047ab;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* INFO TEXT */
+.profile-card p {
+    font-size: 16px;
+    color: #333;
+    margin: 8px 0;
+}
+
+/* BUTTONS */
+.profile-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #0047ab;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-card button:hover {
+    background: #002f6c;
+    transform: scale(1.03);
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+/* GLOBAL BACKGROUND */
+body {
+    background: linear-gradient(to right, #0047ab, #00bfff);
+    font-family: Arial;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    min-height: 100%;
+}
+
+body {
+    padding-top: 90px;
+}
+
+.page-bg {
+    min-height: 100vh;
+}
+
+.profile-card {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.bio, .interests, .stats, .activity {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.tag {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 5px 10px;
+    margin: 3px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px; /* adds space between items */
+    margin-top: 10px;
+}
+
+.stats-grid div {
+    flex: 1;
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
